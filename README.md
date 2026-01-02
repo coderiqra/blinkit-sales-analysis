@@ -39,8 +39,8 @@ Ensure **Python 3.8+** is installed.
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/your-username/Blinkit_End_to_End_Analysis.git
-cd Blinkit_End_to_End_Analysis
+git clone https://github.com/coderiqra/blinkit-sales-analysis.git
+cd Blinkit-sales-Analysis
 ```
 
 ### 2️⃣ (Optional) Create a Virtual Environment
@@ -69,7 +69,7 @@ Run notebooks sequentially from the `notebooks/` folder.
 ## 📂 Project Structure
 
 ```
-Blinkit_End_to_End_Analysis/
+Blinkit-sales-Analysis/
 │
 ├── data/
 │   ├── raw/
